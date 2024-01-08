@@ -2,4 +2,5 @@
 
 ### Briefing/Debriefing
 
-Yuh
+### Goal
+- [ ] Een Responsive en Interactieve website.

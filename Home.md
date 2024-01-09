@@ -10,7 +10,7 @@
 ### [3. Bouwen 🏗️  ](https://github.com/Jason2426/the-startup-responsive-interactieve-website/wiki/Bouwen)
 > Lees hier hoe ik ben begonnen met het bouwen van de website (Mobile First)
 
-### [4. Integreren 🛫 ]()
+### [4. Integreren 🛫 ](https://github.com/Jason2426/the-startup-responsive-interactieve-website/wiki/Integreren-%F0%9F%9B%AB)
 
 ### [5. Testen 👨‍🚀 ](https://github.com/Jason2426/the-startup-responsive-interactieve-website/wiki/Testen)
 

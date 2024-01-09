@@ -21,6 +21,7 @@ Deze copy, alsmede de volgorde van de elementen op de pagina, zijn niet in steen
 ***
 
 ## Re: 🔁 
-De opdracht is erg duidelijk en gelukkig hebben we van Jesse een aantal dingen meegekregen in een **[Google Drive](https://drive.google.com/drive/u/0/folders/1PnVWBbiXkwGQ1Q9n-g2x8qHIinMBnELs)** waaronder de huisstijl, een copy met content die we in de site kunnen verwerken, het font dat gebruikt kan worden en ook een aantal mooie foto's van een illustrator. 
+De opdracht is erg duidelijk en gelukkig hebben we van Jesse een aantal dingen meegekregen in een **[Google Drive](https://drive.google.com/drive/u/0/folders/1PnVWBbiXkwGQ1Q9n-g2x8qHIinMBnELs)** waaronder de huisstijl, een copy met content die we in de site kunnen verwerken, het font dat gebruikt kan worden en ook een aantal mooie foto's van een illustrator. Daarnaast heeft Jesse ook een aantal suggesties in de copy gezet, bijvoorbeeld dat we eventueel een carousel voor een bepaald gedeelte zou kunnen gebruiken.
 
-Het project is nu al heel anders als mijn vorige omdat we al content en een huisstijl hebben gekregen, wat super fijn is en mij kan laten focussen op het realiseren van de website in de plaats van het bedenken van content en het samenstellen van een nieuwe huisstijl
+Het project is nu al heel anders als mijn vorige omdat we al content en een huisstijl hebben gekregen, wat super fijn is en mij kan laten focussen op het realiseren van de website in de plaats van het bedenken van content en het samenstellen van een nieuwe huisstijl want dit kost ook wel wat tijd heb ik gemerkt. 
+

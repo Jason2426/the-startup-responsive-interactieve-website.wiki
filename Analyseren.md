@@ -1,6 +1,21 @@
-## Analyseerfase
+# Analyseerfase 🔍 
 
-### Briefing/Debriefing
+***
 
-### Goal
-- [ ] Een Responsive en Interactieve website.
+## Opdrachtomschrijving 📝 
+**Lifely** is een innovatiebureau. We helpen organisaties de juiste technologische stappen te zetten in met onze experts op diverse gebieden. Binnen die propositie willen we machine learning lanceren. Hiervoor moet een pagina gemaakt worden voor op onze website waarmee we de “AI Design Sprint” uitleggen.
+
+Deze copy, alsmede de volgorde van de elementen op de pagina, zijn niet in steen gegoten. Het is echter wel van belang dat het een lopend verhaal wordt voor de eindgebruiker. In de map Assets zul je een styleguide vinden van onze huisstijl, samen met diverse materialen vinden om te pagina visueel mee te vullen. Niet alle foto’s hoeven gebruikt te worden.
+
+**Opdrachtgever**: Lifely, Jesse de Vries, jesse@lifely.nl
+
+**Presentatie**: 25 januari om 10:00 in de Lifely Studio
+
+***
+
+## Team Debriefing 📫 
+
+[Debriefing AI-Design Sprint.pdf](https://github.com/Jason2426/the-startup-responsive-interactieve-website/files/13872039/Debriefing.AI-Design.Sprint.pdf)
+
+
+***

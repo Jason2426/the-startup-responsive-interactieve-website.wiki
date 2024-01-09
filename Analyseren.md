@@ -19,3 +19,5 @@ Deze copy, alsmede de volgorde van de elementen op de pagina, zijn niet in steen
 
 
 ***
+
+De opdracht is erg duidelijk en gelukkig hebben we van Jesse een aantal dingen meegekregen in een google drive waaronder de huisstijl, een copy met content die we in de site kunnen verwerken, het font dat gebruikt kan worden en ook een aantal coole foto's

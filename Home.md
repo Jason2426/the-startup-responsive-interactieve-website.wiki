@@ -1,4 +1,4 @@
-## Lifely AI-Design Sprint Project
+## Lifely AI-Design Sprint Project 🤖 
 
 
 ### [1. Analyseren 🕵️ ](https://github.com/Jason2426/the-startup-responsive-interactieve-website/wiki/Analyseren)

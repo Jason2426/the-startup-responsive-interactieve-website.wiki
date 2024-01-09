@@ -2,7 +2,7 @@
 
 
 ### [1. Analyseren 🕵️ ](https://github.com/Jason2426/the-startup-responsive-interactieve-website/wiki/Analyseren)
-> Lees hier onder andere de opdrachtomschrijving en debriefing.
+> Lees hier onder andere de opdrachtomschrijving en de debriefing.
 
 ### [2. Ontwerpen 🎨 ](https://github.com/Jason2426/the-startup-responsive-interactieve-website/wiki/Ontwerpen-%F0%9F%8E%A8)
 > Bekijk hier mijn idee schetsen, responsive design schetsen en de designs in Figma. 

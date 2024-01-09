@@ -25,3 +25,4 @@ De opdracht is erg duidelijk en gelukkig hebben we van Jesse een aantal dingen m
 
 Het project is nu al heel anders als mijn vorige omdat we al content en een huisstijl hebben gekregen, wat super fijn is en mij kan laten focussen op het realiseren van de website in de plaats van het bedenken van content en het samenstellen van een nieuwe huisstijl want dit kost ook wel wat tijd heb ik gemerkt. 
 
+*** 

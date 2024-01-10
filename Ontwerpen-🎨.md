@@ -9,10 +9,16 @@ Ik ben begonnen met het maken van idee schetsen voor het mobiele ontwerp waarond
 
 ## Schetsen ✏️ 
 
-> Card design idee schetsen
+> Card design idee schetsen voor (Steps section)
 ![image](https://github.com/Jason2426/the-startup-responsive-interactieve-website/assets/143999883/edd9e892-7c19-4c4a-b04e-9a6475638931)
 > Mobile Breakdown schets + carousel schets
 ![image](https://github.com/Jason2426/the-startup-responsive-interactieve-website/assets/143999883/a1593ca3-7124-40f2-91fa-46446e275882)
+> Desktop schets + Mobile Breakdown
+![image](https://github.com/Jason2426/the-startup-responsive-interactieve-website/assets/143999883/2e2c1589-4baa-4823-8e57-8ba7cc31afb3)
+> Card design idee schetsen voor (Cases section)
+![image](https://github.com/Jason2426/the-startup-responsive-interactieve-website/assets/143999883/97199dc1-dfb3-4af0-9073-d887b89787f2)
+
+
 
 
 

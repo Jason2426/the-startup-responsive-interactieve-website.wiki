@@ -9,10 +9,11 @@ Ik ben begonnen met het maken van idee schetsen voor het mobiele ontwerp waarond
 
 ## Schetsen ✏️ 
 
-![IMG_6759](https://github.com/Jason2426/the-startup-responsive-interactieve-website/assets/143999883/7de297eb-196c-44de-86f6-d06246a0b895)
-![IMG_6760](https://github.com/Jason2426/the-startup-responsive-interactieve-website/assets/143999883/df9938be-0173-4e60-97d5-572b318a5e4a)
-![IMG_6761](https://github.com/Jason2426/the-startup-responsive-interactieve-website/assets/143999883/8385df2f-9240-4e84-9d05-bbe93bcebca5)
-![IMG_6762](https://github.com/Jason2426/the-startup-responsive-interactieve-website/assets/143999883/7e98e91e-7622-45b1-bd39-c5ad5832ce17)
+> Card design idee schetsen
+![image](https://github.com/Jason2426/the-startup-responsive-interactieve-website/assets/143999883/edd9e892-7c19-4c4a-b04e-9a6475638931)
+> Mobile Breakdown schets + carousel schets
+![image](https://github.com/Jason2426/the-startup-responsive-interactieve-website/assets/143999883/a1593ca3-7124-40f2-91fa-46446e275882)
+
 
 
 ***

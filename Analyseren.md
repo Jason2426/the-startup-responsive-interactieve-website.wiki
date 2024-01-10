@@ -1,7 +1,3 @@
-# Analyseerfase 🔍 
-
-***
-
 ## Opdrachtomschrijving 📝 
 **Lifely** is een innovatiebureau. We helpen organisaties de juiste technologische stappen te zetten in met onze experts op diverse gebieden. Binnen die propositie willen we machine learning lanceren. Hiervoor moet een pagina gemaakt worden voor op onze website waarmee we de “AI Design Sprint” uitleggen.
 

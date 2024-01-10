@@ -10,11 +10,11 @@ We hebben de vrijheid gekregen om de pagina te maken aan de hand van de gekregen
 ![IMG_6761](https://github.com/Jason2426/the-startup-responsive-interactieve-website/assets/143999883/8385df2f-9240-4e84-9d05-bbe93bcebca5)
 ![IMG_6762](https://github.com/Jason2426/the-startup-responsive-interactieve-website/assets/143999883/7e98e91e-7622-45b1-bd39-c5ad5832ce17)
 
-## Figma Designs 💻 
+## Figma Designs 💻🎨 
 
 [Style 👔 ](https://www.figma.com/file/uw9X0KqXMUkGMPITPAut3H/AI-Design-Sprint?type=design&node-id=42%3A188&mode=design&t=o5iQ1lwndVWYg4J9-1)
 
-[Mobile Design](https://www.figma.com/file/uw9X0KqXMUkGMPITPAut3H/AI-Design-Sprint?type=design&node-id=1%3A2&mode=design&t=o5iQ1lwndVWYg4J9-1)
+[Mobile Design 📱 ](https://www.figma.com/file/uw9X0KqXMUkGMPITPAut3H/AI-Design-Sprint?type=design&node-id=1%3A2&mode=design&t=o5iQ1lwndVWYg4J9-1)
 
-[Desktop Design](https://www.figma.com/file/uw9X0KqXMUkGMPITPAut3H/AI-Design-Sprint?type=design&node-id=0%3A1&mode=design&t=o5iQ1lwndVWYg4J9-1)
+[Desktop Design 🖥️ ](https://www.figma.com/file/uw9X0KqXMUkGMPITPAut3H/AI-Design-Sprint?type=design&node-id=0%3A1&mode=design&t=o5iQ1lwndVWYg4J9-1)
 

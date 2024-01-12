@@ -1,4 +1,4 @@
-# Geschreven issues 
+# Geschreven issues 🎫 
 
 ## Zoe 👩🏻‍💻
 

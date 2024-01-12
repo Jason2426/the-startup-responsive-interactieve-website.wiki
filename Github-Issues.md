@@ -31,9 +31,9 @@
 > Tip
 
 * [Github Issue #5](https://github.com/J3SS3HVA/the-startup-responsive-interactieve-website/issues/9)
-> Top
+> Tip & top
 
 * [Github Issue #6](https://github.com/J3SS3HVA/the-startup-responsive-interactieve-website/issues/10)
-> Top 
+> Top & top
 
 

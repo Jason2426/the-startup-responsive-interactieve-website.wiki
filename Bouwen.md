@@ -5,7 +5,7 @@ Zoals bij het begin van elk project ben ik begonnen met het schrijven van alle H
 
 ## Mobile First 
 
-Na alle HTML te hebben geschreven ben ik begonnen met het stylen van de mobiele weergave, ik heb dit aan de hand van de browser inspector gedaan en geprobeerd totdat het er in mijn ogen mooi uit zag. Ik heb dus aan de hand van de browser inspector de responsiveness getest en gebouwd. Kwa breakpoints heb ik geprobeerd de weergave steeds wat breder gemaakt totdat het er lelijk uit zou zien, op die momenten heb ik breakpoints toegevoegd en natuurlijk styling zodat het er weer netjes uit zou zien. 
+Na alle HTML te hebben geschreven ben ik begonnen met het stylen van de mobiele weergave, ik heb dit aan de hand van de browser inspector gedaan en geprobeerd totdat het er in mijn ogen mooi uit zag. Ik heb dus aan de hand van de browser inspector de responsiveness getest en gebouwd. Kwa breakpoints heb ik geprobeerd de weergave steeds wat breder gemaakt totdat het er lelijk uit zou zien, op die momenten heb ik dus breakpoints toegevoegd en natuurlijk styling zodat het er weer netjes uit zou zien. 
 
 *** 
 

@@ -2,7 +2,7 @@ Tijdens de briefing heeft ons groepje toegang gekregen tot een [Google Drive](ht
 
 We hebben de vrijheid gekregen om de pagina te maken aan de hand van de gekregen style guide maar dit is dus niet verplicht. Ik zal de pagina ontwerpen aan de hand van de style guide met wat zelf toegevoegde twists en tweaks.  
 
-Ik ben begonnen met het maken van idee schetsen voor het mobiele ontwerp waaronder de cards die ik uiteindelijk in de carousel wil gaan zetten. Daarna heb ik een aantal breakdown schetsen gemaakt voor mobiel.
+Ik ben begonnen met het maken van idee schetsen voor het mobiele ontwerp waaronder de cards die ik uiteindelijk in de carousel wil gaan zetten voor de stappen section. Daarna heb ik een aantal breakdown schetsen gemaakt voor mobiel.
 
 ***
 

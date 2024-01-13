@@ -26,3 +26,9 @@ Het project is nu al heel anders als mijn vorige omdat we al content en een huis
 Als oplevering zal ik een responsive pagina ontwerpen aan de hand van de bestaande huisstijl voor de 'Ai Design Sprint' en daar een prototype van bouwen met HTML, CSS en Javascript.
 
 **Presentatie**: 25 januari om 10:00 in de Lifely Studio
+
+## Mindmap
+> In de onderstaande foto kun je de mindmap zien de we als squad na de briefing hebben gemaakt
+
+![image](https://github.com/Jason2426/the-startup-responsive-interactieve-website/assets/143999883/ac5d6651-74b8-42fb-ad18-53edda15bff5)
+

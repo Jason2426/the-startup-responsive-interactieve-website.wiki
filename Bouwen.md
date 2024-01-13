@@ -1,12 +1,11 @@
-Bij dit project word het aangeraden om mobile first te beginnen met het schrijven van de HTML & CSS. Om deze reden ben ik ook begonnen met het maken van de pagina voor mobiel. 
+Bij dit project word het aangeraden om mobile first te beginnen met het schrijven van de HTML & CSS. Om deze reden ben ik ook begonnen met het maken van de pagina voor mobile en kleinere schermen. 
 
-Zoals altijd ben ik begonnen met het schrijven van alle HTML elementen, ook heb ik gelijk de map met assets die we gekregen hadden van Jesse toegevoegd aan het project. 
+Zoals bij het begin van elk project ben ik begonnen met het schrijven van alle HTML elementen, ook heb ik gelijk de map met assets die we gekregen hadden van Jesse toegevoegd aan het project. 
 ***
 
-## Breakpoints 🍳 
-* Mobiele apparaten : 320px - 480px
-* Laptops en kleinere apparaten : 769px - 1024px
-* Grote en desktop schermen : 1025px - 1200px 
+## Mobile First 
+
+Na alle HTML te hebben geschreven ben ik begonnen met het stylen van de mobiele weergave, ik heb dit aan de hand van de browser inspector gedaan en geprobeerd totdat het er in mijn ogen mooi uit zag. Ik heb dus aan de hand van de browser inspector de responsiveness getest en gebouwd. Kwa breakpoints heb ik geprobeerd de weergave steeds wat breder gemaakt totdat het er lelijk uit zou zien, op die momenten heb ik breakpoints toegevoegd en natuurlijk styling zodat het er weer netjes uit zou zien. 
 
 *** 
 

@@ -11,7 +11,7 @@ Na alle HTML te hebben geschreven ben ik begonnen met het stylen van de mobiele 
 
 ## Card Interaction 
 
-Voor de steps section wil ik graag een carousel bouwen aan de hand van CSS Scroll snap, zie de onderstaande links. 
+Voor de steps section wil ik graag een carousel bouwen aan de hand van CSS Scroll snap, zie de onderstaande links. Daarnaast wil ik het ook zo maken dat de carousel automatisch na een bepaald aantal seconden naar de volgende slide/card gaat. 
 
 Bronnen 🔗 
 * [CSS Scroll Snap](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_scroll_snap)

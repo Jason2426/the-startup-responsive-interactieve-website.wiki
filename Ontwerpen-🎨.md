@@ -17,6 +17,11 @@ Ik ben begonnen met het maken van idee schetsen voor het mobiele ontwerp waarond
 > Card design idee schetsen voor (Cases section)
 ![image](https://github.com/Jason2426/the-startup-responsive-interactieve-website/assets/143999883/97199dc1-dfb3-4af0-9073-d887b89787f2)
 
+### Wireflow schets ➿ 
+> Wireflow / interactie schets met interactie principes : feedback, feedforward en progressive disclosure. 
+![image](https://github.com/Jason2426/the-startup-responsive-interactieve-website/assets/143999883/1b956cf5-1e8a-4d05-b306-9009412aa841)
+
+
 
 
 
@@ -31,4 +36,7 @@ Ik ben begonnen met het maken van idee schetsen voor het mobiele ontwerp waarond
 [Mobile Design 📱 ](https://www.figma.com/file/uw9X0KqXMUkGMPITPAut3H/AI-Design-Sprint?type=design&node-id=1%3A2&mode=design&t=o5iQ1lwndVWYg4J9-1)
 
 [Desktop Design 🖥️ ](https://www.figma.com/file/uw9X0KqXMUkGMPITPAut3H/AI-Design-Sprint?type=design&node-id=0%3A1&mode=design&t=o5iQ1lwndVWYg4J9-1)
+
+
+
 

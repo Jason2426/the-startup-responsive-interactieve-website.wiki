@@ -20,6 +20,8 @@ Bronnen 🔗
 
 * [CSS Scroll Snap Margin](https://developer.mozilla.org/en-US/docs/Web/CSS/scroll-margin)
 
+* [Scroll Snap Example](https://codepen.io/steeven7/pen/bGvLdje?editors=1010)
+
 *** 
 
 

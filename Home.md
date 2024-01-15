@@ -7,7 +7,7 @@
 ### [2. Ontwerpen 🎨 ](https://github.com/Jason2426/the-startup-responsive-interactieve-website/wiki/Ontwerpen-%F0%9F%8E%A8)
 > Bekijk hier mijn idee schetsen, responsive design schetsen en de designs in Figma. 
 
-### [3. Bouwen 🏗️  ](https://github.com/Jason2426/the-startup-responsive-interactieve-website/wiki/Bouwen)
+### [3. Bouwen 🏗️  ](https://github.com/Jason2426/the-startup-responsive-interactieve-website/wiki/Bouwen-%F0%9F%8F%97%EF%B8%8F)
 > Lees hier hoe ik ben begonnen met het bouwen van de website (Mobile First)
 
 ### [4. Integreren 🛫 ](https://github.com/Jason2426/the-startup-responsive-interactieve-website/wiki/Integreren-%F0%9F%9B%AB)

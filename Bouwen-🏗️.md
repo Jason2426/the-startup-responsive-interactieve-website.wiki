@@ -25,7 +25,7 @@ Last bp : 1200px
 
 ## Card Interaction 🃏 
 
-Voor de steps section wil ik graag een carousel bouwen aan de hand van CSS Scroll snap, zie de onderstaande links. Daarnaast wil ik het ook zo maken dat de carousel automatisch na een bepaald aantal seconden naar de volgende slide/card gaat. 
+Voor de steps section wil ik graag een carousel bouwen aan de hand van CSS Scroll snap, zie de onderstaande links bij bronnen. Daarnaast wil ik het ook zo maken dat de carousel automatisch na een bepaald aantal seconden naar de volgende slide/card gaat. De carousel moet ook een pager hebben zodat de gebruiker bijvoorbeeld op mobiel weet bij welke stap die is.
 
 Zie hieronder hoe ik de CSS Scroll snap property toepas. 
 

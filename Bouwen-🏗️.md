@@ -13,6 +13,30 @@ Na alle HTML te hebben geschreven ben ik begonnen met het stylen van de mobiele 
 
 Voor de steps section wil ik graag een carousel bouwen aan de hand van CSS Scroll snap, zie de onderstaande links. Daarnaast wil ik het ook zo maken dat de carousel automatisch na een bepaald aantal seconden naar de volgende slide/card gaat. 
 
+Zie hieronder hoe ik de CSS Scroll snap property toepas. 
+
+```css
+
+    .carousel {
+        display: flex;
+        gap: 50px; /* Spacing between cards */
+        overflow: auto;
+        scroll-snap-type: x mandatory; /* The visual viewport of this scroll container must snap to a snap position if it isn't currently scrolled. */
+        scroll-behavior: smooth;
+        scroll-padding: 0 24px;
+    }
+
+    .card {
+        min-width: 350px;
+        margin-top: calc(var(--primary-spacing) * 2);
+        margin-bottom: calc(var(--secondary-spacing) + var(--primary-spacing));
+        border-radius: calc(var(--primary-spacing) - 0.5em);
+        outline: solid 0.5px;
+        outline-color: #969691;
+        scroll-snap-align: center;
+    }
+
+``` 
 Bronnen 🔗 
 * [CSS Scroll Snap](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_scroll_snap)
 
@@ -21,6 +45,8 @@ Bronnen 🔗
 * [CSS Scroll Snap Margin](https://developer.mozilla.org/en-US/docs/Web/CSS/scroll-margin)
 
 * [Scroll Snap Example on CodePen](https://codepen.io/steeven7/pen/bGvLdje?editors=1010)
+
+* [Mastering The CSS Scroll Snap Property](https://dev.to/joanayebola/mastering-the-css-scroll-snap-property-135a)
 
 *** 
 

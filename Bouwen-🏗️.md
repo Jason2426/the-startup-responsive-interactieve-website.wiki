@@ -68,4 +68,6 @@ Zie hieronder hoe ik de CSS Scroll snap property toepas.
 
 * [Refactoring HTML and CSS](https://christinatruong.medium.com/refactoring-html-and-css-69de73a5fb88)
 
+[Scroll Snap Carousel with Indicator ](https://codepen.io/nolanlawson/pen/pGLvJp)
+
 *** 

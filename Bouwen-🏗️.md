@@ -66,4 +66,6 @@ Zie hieronder hoe ik de CSS Scroll snap property toepas.
 
 * [Mastering The CSS Scroll Snap Property](https://dev.to/joanayebola/mastering-the-css-scroll-snap-property-135a)
 
+* [Refactoring HTML and CSS](https://christinatruong.medium.com/refactoring-html-and-css-69de73a5fb88)
+
 *** 

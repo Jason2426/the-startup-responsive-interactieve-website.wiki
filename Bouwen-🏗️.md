@@ -74,4 +74,5 @@ Zie hieronder hoe ik de CSS Scroll snap property toepas.
 
 * [Scroll driven animations van Krijn ](https://scroll-driven-animations.style/)
 
+* []()
 *** 

@@ -16,9 +16,11 @@
 
 *  Als bedrijfseigenaar wil ik de site op mijn telefoon kunnen bekijken en to get a better view of the AI Design Sprint & Als gebruiker wil ik de site ook op mijn laptop kunnen bekijken (1)
 
-*  Als bedrijfseigenaar wil ik alle stappen van de AI Design Sprint kunnen bekijken (2)
+* Als bedrijfseigenaar wil ik meer te weten komen over het process van de AI Design Sprint onder andere de stappen (2)
 
-*  Als bedrijfseigenaar wil ik duidelijk kunnen zien hoe ik een afspraak kan maken voor de AI Design Sprint. (CTA's) (3)
+*  Als bedrijfseigenaar wil ik alle stappen van de AI Design Sprint kunnen bekijken (3)
+
+*  Als bedrijfseigenaar wil ik duidelijk kunnen zien hoe ik een afspraak kan maken voor de AI Design Sprint. (CTA's) (4)
 
 
 ### Proef test de scenario's 
@@ -27,7 +29,20 @@
 
 ### Test resultaten met gebruikers 
 
+Scenario 1 : 
+
+Scenario 2 : 
+
+Sascha : Ging scrollen, kwam allemaal dingen tegen en kwam gelijk de stappen tegen. Duidelijke Titel van de section. 
+
+Suggestie : Knop op de header/hero toevoegen met link naar de stappen section.
+
 Scenario 3 : 
+Sascha : Het is niet helemaal duidelijk dat het een carousel is. 
+
+Suggestie : Indicator toevoegen onder de carousel (feedback) en eventueel buttons (doorklik arrows) om de volgende stap te zien. Of de volgende stap voor een deel laten zien op het scherm. 
+
+Scenario 4 : 
 Tom : Ging direct naar het menu omdat die daar verwachtte alles daar te kunnen vinden dus onder andere een afspraak maken. Na het inklappen van het menu zag die gelijk de CTA om een afspraak te maken. 
 
 Suggestie : Onderaan in het menu een knop waar je een afspraak kunt maken. 

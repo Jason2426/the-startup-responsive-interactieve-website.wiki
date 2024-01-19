@@ -14,13 +14,12 @@
 
 ### Taken in scenario's 
 
-* Als bedrijfseigenaar wil ik de site op mijn telefoon kunnen kijken & Als gebruiker wil ik de site ook op mijn laptop kunnen bekijken
+* Als bedrijfseigenaar wil ik de site op mijn telefoon kunnen bekijken en to get a better view of the AI Design Sprint & Als gebruiker wil ik de site ook op mijn laptop kunnen bekijken
 
 * Als bedrijfseigenaar wil ik alle stappen van de AI Design Sprint kunnen bekijken 
 
 * Als bedrijfseigenaar wil ik duidelijk kunnen zien hoe ik een afspraak kan maken voor de AI Design Sprint. (CTA's) 
 
-* Als bedrijfseigenaar wil ik door de site kunnen navigeren 
 
 ### Proef test de scenario's 
 

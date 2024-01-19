@@ -50,9 +50,12 @@ Suggestie : Onderaan in het menu een knop waar je een afspraak kunt maken.
 Metehan : De tekst in het menu valt me als eerste op niet de kopjes 
 
 
+### Samenvatting Usertesting
 
 
-### Samenvatting 
+### Code Reviews Medestudenten ]
+
+Gekozen medestudenten : Metehan, Damian en Lemuel. 
 
 
 [ ] 1. Maak een lijst met taken die je wilt testen

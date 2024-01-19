@@ -47,6 +47,8 @@ Tom : Ging direct naar het menu omdat die daar verwachtte alles daar te kunnen v
 
 Suggestie : Onderaan in het menu een knop waar je een afspraak kunt maken. 
 
+Metehan : De tekst in het menu valt me als eerste op niet de kopjes 
+
 
 
 

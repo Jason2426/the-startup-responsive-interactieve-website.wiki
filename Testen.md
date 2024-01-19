@@ -22,7 +22,11 @@
 
 
 [ ] 1. Maak een lijst met taken die je wilt testen
+
 [ ] 2. Schrijf de taken in scenario's 
+
 [ ] 3. Proef test de scenario's 
+
 [ ] 4. Test met de gebruikers 
+
 [ ] 5. Documenteer je testplan in je Wiki

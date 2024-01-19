@@ -14,11 +14,11 @@
 
 ### Taken in scenario's 
 
-* Als bedrijfseigenaar wil ik de site op mijn telefoon kunnen bekijken en to get a better view of the AI Design Sprint & Als gebruiker wil ik de site ook op mijn laptop kunnen bekijken
+*  Als bedrijfseigenaar wil ik de site op mijn telefoon kunnen bekijken en to get a better view of the AI Design Sprint & Als gebruiker wil ik de site ook op mijn laptop kunnen bekijken (1)
 
-* Als bedrijfseigenaar wil ik alle stappen van de AI Design Sprint kunnen bekijken 
+*  Als bedrijfseigenaar wil ik alle stappen van de AI Design Sprint kunnen bekijken (2)
 
-* Als bedrijfseigenaar wil ik duidelijk kunnen zien hoe ik een afspraak kan maken voor de AI Design Sprint. (CTA's) 
+*  Als bedrijfseigenaar wil ik duidelijk kunnen zien hoe ik een afspraak kan maken voor de AI Design Sprint. (CTA's) (3)
 
 
 ### Proef test de scenario's 
@@ -26,6 +26,12 @@
 
 
 ### Test resultaten met gebruikers 
+
+Scenario 3 : 
+Tom : Ging direct naar het menu omdat die daar verwachtte alles daar te kunnen vinden dus onder andere een afspraak maken. Na het inklappen van het menu zag die gelijk de CTA om een afspraak te maken. 
+
+Suggestie : Onderaan in het menu een knop waar je een afspraak kunt maken. 
+
 
 
 

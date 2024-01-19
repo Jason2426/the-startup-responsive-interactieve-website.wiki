@@ -1,4 +1,4 @@
-## Geschreven issues Mobile First 🎫 
+## Geschreven issues Mobile First (HTML & CSS) 🎫 
 
 ### Zoe 👩🏻‍💻
 

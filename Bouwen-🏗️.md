@@ -7,6 +7,9 @@ Zoals bij het begin van elk project ben ik begonnen met het schrijven van alle H
 
 Na alle HTML te hebben geschreven ben ik begonnen met het stylen van de mobiele weergave, ik heb dit aan de hand van de browser inspector gedaan en geprobeerd totdat het er in mijn ogen mooi uit zag. Ik heb dus aan de hand van de browser inspector de responsiveness getest en gebouwd. Kwa breakpoints heb ik geprobeerd de weergave steeds wat breder gemaakt totdat het er lelijk uit zou zien, op die momenten heb ik dus breakpoints toegevoegd en natuurlijk styling zodat het er weer netjes uit zou zien. 
 
+Tijdens het maken van de one col layout heb ik het met Krijn over de responsivness van de website gehad en heeft Krijn een aantal suggesties gedaan om mijn CSS en Responsivness uiteindelijk beter te maken. (Zie suggesties onder 
+
+
 ```
 Breakpoints 
 
@@ -53,6 +56,12 @@ Zie hieronder hoe ik de CSS Scroll snap property toepas.
 ``` 
 
 ***
+
+## Suggesties 💡
+
+<img width="989" alt="Screenshot 2024-01-22 at 11 46 11" src="https://github.com/Jason2426/the-startup-responsive-interactieve-website/assets/143999883/8de7a1b7-e61a-46cf-830a-fcff4a5486f9">
+
+<img width="989" alt="Screenshot 2024-01-22 at 11 53 23" src="https://github.com/Jason2426/the-startup-responsive-interactieve-website/assets/143999883/dda353a4-f785-4efc-8299-af29a5ddb366">
 
 
 ## Bronnen 🔗 

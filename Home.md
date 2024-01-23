@@ -15,3 +15,6 @@
 
 ### [5. Testen 👨‍🚀 ](https://github.com/Jason2426/the-startup-responsive-interactieve-website/wiki/Testen)
 > Lees hier hoe ik de site heb getest op responsiveness en toegankelijkheid.
+
+
+### [Oplevering Project](https://github.com/Jason2426/the-startup-responsive-interactieve-website/wiki/Oplevering-Project)

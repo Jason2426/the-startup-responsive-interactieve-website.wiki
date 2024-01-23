@@ -87,5 +87,4 @@ Krijn heeft een aantal suggesties gedaan tijdens dat ik aan het bouwen was van h
 
 * [Scroll driven animations van Krijn ](https://scroll-driven-animations.style/)
 
-* []()
 *** 

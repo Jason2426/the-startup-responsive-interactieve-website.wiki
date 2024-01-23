@@ -60,6 +60,7 @@ Zie hieronder hoe ik de CSS Scroll snap property toepas.
 ## Suggesties 💡
 
 Krijn heeft een aantal suggesties gedaan tijdens dat ik aan het bouwen was van het project onder andere de vrij nieuwe [scroll driven animations met CSS](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_scroll-driven_animations) hij vertelde dat het vet zou zijn als ik mijn scroll indicator met de nieuwe methode zou kunnen maken maar ik vond het nog lastig om het te combineren met de code die ik al had.
+[Link met voorbeeld van een scroll driven animation](https://12daysofweb.dev/2023/css-scroll-driven-animations/)
 
 <img width="989" alt="Screenshot 2024-01-22 at 11 46 11" src="https://github.com/Jason2426/the-startup-responsive-interactieve-website/assets/143999883/8de7a1b7-e61a-46cf-830a-fcff4a5486f9">
 

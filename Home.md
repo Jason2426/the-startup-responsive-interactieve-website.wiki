@@ -17,5 +17,5 @@
 > Lees hier hoe ik de site heb getest op responsiveness en toegankelijkheid.
 
 
-### [Oplevering Project](https://github.com/Jason2426/the-startup-responsive-interactieve-website/wiki/Oplevering-Project)
+### [Oplevering Project 🍵 ](https://github.com/Jason2426/the-startup-responsive-interactieve-website/wiki/Oplevering-Project)
 > Lees hier hoe de project oplevering is verlopen en onder andere hoe ik mijn ontwerpkeuzes heb uitgelegd binnen de squad en aan de opdrachtgever.

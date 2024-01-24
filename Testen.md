@@ -53,17 +53,21 @@ Metehan : De tekst in het menu valt me als eerste op niet de kopjes
 ### Samenvatting Usertesting
 
 
-### Code Reviews Medestudenten ]
+### Code Reviews Medestudenten 
 
 Gekozen medestudenten : Metehan, Damian en Lemuel. 
 
 
-[ ] 1. Maak een lijst met taken die je wilt testen
+[x] 1. Maak een lijst met taken die je wilt testen
 
-[ ] 2. Schrijf de taken in scenario's 
+[x] 2. Schrijf de taken in scenario's 
 
-[ ] 3. Proef test de scenario's 
+[x] 3. Proef test de scenario's 
 
-[ ] 4. Test met de gebruikers 
+[x] 4. Test met de gebruikers 
 
-[ ] 5. Documenteer je testplan in je Wiki
+[x] 5. Documenteer je testplan in je Wiki
+
+### Lighthouse test
+
+![Screenshot 2024-01-24 at 21 34 08](https://github.com/Jason2426/the-startup-responsive-interactieve-website/assets/143999883/e20bd6b7-8173-49c5-becd-345e1af2b951)

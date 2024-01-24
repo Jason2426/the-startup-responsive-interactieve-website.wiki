@@ -2,6 +2,8 @@
 
 - Kan binnen de squad ontwerpkeuzes, eigen ideeën en producten begrijpelijk verwoorden.
 
+***
+
 ## Uitleg ontwerpkeuzes 🗣️ 
 
 * Mobile first 
@@ -15,7 +17,13 @@
 
 * Scroll Driven Animations
 
-## Feedback Jesse 👍 
+***
 
+## Sprint Review 🏃 
+
+**Feedback Jesse**
+
+
+***
 
 ## Project reflectie (zelf) 👨‍💻 

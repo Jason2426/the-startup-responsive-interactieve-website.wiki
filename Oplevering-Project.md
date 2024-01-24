@@ -26,4 +26,8 @@
 
 ***
 
-## Project reflectie (zelf) 👨‍💻 
+## Project zelf reflectie  👨‍💻 
+
+Over het algemeen ben ik tevreden met wat ik heb opgeleverd aan het einde van de sprint. Ik had bijvoorbeeld een paar doelen voor mezelf gesteld aan het begin voor dit project, die ik allemaal heb kunnen waarmaken. Onder andere dat ik veel meer tijd zou besteden aan het schrijven van de HTML & CSS en niet teveel bezig zijn met het ontwerpen in Figma. Daarnaast wilde ik ook een interactie toevoegen met Javascript wat ook gelukt is voor dit project (hamburger menu).
+
+Naast de doelen die ik had gesteld aan het begin van het project heb ik ook voor mijn gevoel een paar erg goede schetsen gemaakt waar ik ideeen uit heb kunnen halen en trots op ben want dit had ik nog nooit op deze manier gedaan. Door de doelen die ik heb gesteld besef ik me eigenlijk dat ik de manier van werken fijn vind en snap waarom bepaalde stappen handig zijn. 

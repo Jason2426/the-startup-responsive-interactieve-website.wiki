@@ -1,10 +1,7 @@
-# Alles over testen 🧪 
-
 
 ***
 
-
-# Usertesting 👤 
+## Usertesting 👤 
 
 ### Lijst met taken die getest moeten worden
 * Check of de site responsive is en alles netjes blijft 
@@ -75,6 +72,8 @@ Gekozen medestudenten : Metehan, Damian en Lemuel.
 ![Screenshot 2024-01-24 at 21 42 25](https://github.com/Jason2426/the-startup-responsive-interactieve-website/assets/143999883/f1279de9-35dd-4c3f-b5d5-511a5b94ab54)
 
 ![Screenshot 2024-01-24 at 21 42 45](https://github.com/Jason2426/the-startup-responsive-interactieve-website/assets/143999883/645ec3e0-a096-409d-be72-37237400cbb1)
+
+***
 
 ### CCA test 🎨 
 

@@ -1,10 +1,10 @@
-# Alles over testen
+# Alles over testen 🧪 
 
 
 ***
 
 
-# Usertesting 
+# Usertesting 👤 
 
 ### Lijst met taken die getest moeten worden
 * Check of de site responsive is en alles netjes blijft 
@@ -12,7 +12,7 @@
 * Check of de carousel werkt ook op alle devices 
 * Check of alle CTA's duidelijk zijn
 
-### Taken in scenario's 
+### Taken in scenario's 📝 
 
 *  Als bedrijfseigenaar wil ik de site op mijn telefoon kunnen bekijken en to get a better view of the AI Design Sprint & Als gebruiker wil ik de site ook op mijn laptop kunnen bekijken (1)
 
@@ -23,7 +23,7 @@
 *  Als bedrijfseigenaar wil ik duidelijk kunnen zien hoe ik een afspraak kan maken voor de AI Design Sprint. (CTA's) (4)
 
 
-### Test resultaten met gebruikers 
+### Test resultaten met gebruikers 👨‍💻 🧪 
 
 Scenario 1 : 
 
@@ -46,7 +46,7 @@ Suggestie : Onderaan in het menu een knop waar je een afspraak kunt maken.
 Metehan : De tekst in het menu valt me als eerste op niet de kopjes 
 
 
-### Samenvatting Usertesting
+### Samenvatting Usertesting 🎏 
 
 De responsivness van de website werkt erg goed en de site functioneert ook redelijk goed. De teksten zijn leesbaar en de CTA's in de eerste section zijn ook zeer duidelijk. Bij de derde section met de carousel is het nog niet helemaal duidelijk dat het een carousel is en er meerdere cards in zitten, dit had ik al wel zelf door en ik wilde hier graag een indicator voor maken aan de hand van scroll driven animations maar dit is helaas niet gelukt. 
 
@@ -72,4 +72,4 @@ Gekozen medestudenten : Metehan, Damian en Lemuel.
 
 ### Lighthouse test 🚨🏠 
 
-![Screenshot 2024-01-24 at 21 34 08](https://github.com/Jason2426/the-startup-responsive-interactieve-website/assets/143999883/e20bd6b7-8173-49c5-becd-345e1af2b951)
+![Screenshot 2024-01-24 at 21 42 25](https://github.com/Jason2426/the-startup-responsive-interactieve-website/assets/143999883/f1279de9-35dd-4c3f-b5d5-511a5b94ab54)

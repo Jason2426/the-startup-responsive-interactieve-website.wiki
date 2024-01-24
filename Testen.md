@@ -68,6 +68,6 @@ Gekozen medestudenten : Metehan, Damian en Lemuel.
 
 [x] 5. Documenteer je testplan in je Wiki
 
-### Lighthouse test
+### Lighthouse test 🚨🏠 
 
 ![Screenshot 2024-01-24 at 21 34 08](https://github.com/Jason2426/the-startup-responsive-interactieve-website/assets/143999883/e20bd6b7-8173-49c5-becd-345e1af2b951)

@@ -23,10 +23,6 @@
 *  Als bedrijfseigenaar wil ik duidelijk kunnen zien hoe ik een afspraak kan maken voor de AI Design Sprint. (CTA's) (4)
 
 
-### Proef test de scenario's 
-
-
-
 ### Test resultaten met gebruikers 
 
 Scenario 1 : 
@@ -52,8 +48,12 @@ Metehan : De tekst in het menu valt me als eerste op niet de kopjes
 
 ### Samenvatting Usertesting
 
+De responsivness van de website werkt erg goed en de site functioneert ook redelijk goed. De teksten zijn leesbaar en de CTA's in de eerste section zijn ook zeer duidelijk. Bij de derde section met de carousel is het nog niet helemaal duidelijk dat het een carousel is en er meerdere cards in zitten, dit had ik al wel zelf door en ik wilde hier graag een indicator voor maken aan de hand van scroll driven animations maar dit is helaas niet gelukt. 
 
-### Code Reviews Medestudenten 
+
+***
+
+### Code Reviews Medestudenten 👨‍💻 
 
 Gekozen medestudenten : Metehan, Damian en Lemuel. 
 
@@ -67,6 +67,8 @@ Gekozen medestudenten : Metehan, Damian en Lemuel.
 [x] 4. Test met de gebruikers 
 
 [x] 5. Documenteer je testplan in je Wiki
+
+***
 
 ### Lighthouse test 🚨🏠 
 

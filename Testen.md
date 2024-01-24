@@ -73,3 +73,14 @@ Gekozen medestudenten : Metehan, Damian en Lemuel.
 ### Lighthouse test 🚨🏠 
 
 ![Screenshot 2024-01-24 at 21 42 25](https://github.com/Jason2426/the-startup-responsive-interactieve-website/assets/143999883/f1279de9-35dd-4c3f-b5d5-511a5b94ab54)
+
+![Screenshot 2024-01-24 at 21 42 45](https://github.com/Jason2426/the-startup-responsive-interactieve-website/assets/143999883/645ec3e0-a096-409d-be72-37237400cbb1)
+
+### CCA test 🎨 
+
+Wat mij opviel in de huisstijl van Lifely waren de twee kleurcombinaties in de screenshots hieronder. Ik had al het gevoel dat deze kleuren niet goed leesbaar zouden zijn voor alle mensen en hierbij een bevestiging
+
+![Screenshot 2024-01-24 at 21 49 27](https://github.com/Jason2426/the-startup-responsive-interactieve-website/assets/143999883/a3141f38-3296-4db1-bf0e-ff2119df6619)
+
+![Screenshot 2024-01-24 at 21 51 15](https://github.com/Jason2426/the-startup-responsive-interactieve-website/assets/143999883/14dd42dc-2d06-417f-995b-e70fb49b271e)
+

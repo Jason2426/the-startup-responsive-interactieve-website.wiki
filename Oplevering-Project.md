@@ -32,7 +32,7 @@ Over het algemeen ben ik tevreden met wat ik heb opgeleverd aan het einde van de
 
 Naast de doelen die ik had gesteld aan het begin van het project heb ik ook voor mijn gevoel een paar erg goede schetsen gemaakt waar ik goede ideeen uit heb kunnen halen en trots op ben want dit had ik nog nooit eerder op deze manier gedaan. Kwa documentatie is alles ook vlekkeloos verlopen en ik denk ook dat het vele malen beter is als hoe ik het in mijn vorige project heb gedocumenteerd. Ik ben me nu ook meer bewust van waarom ik sommige dingen op een manier doe en kan de voordelen ervan inzien. 
 
-De laatste week van de sprint wilde ik graag nog leren hoe ik een scroll driven indicator kon maken maar dit is helaas niet gelukt, ik vond het lastig om de technieken te combineren, in dit geval scroll snapping en scroll driven animations. Na het zien van de bestaande Lifely website en de we love web van Fenna wil ik graag nogsteeds leren hoe ik deze techniek kan toepassen en combineren met andere technieken die ik al weet of nog niet. 
+De laatste week van de sprint wilde ik graag nog leren hoe ik een scroll driven indicator kon maken maar dit is helaas niet gelukt, ik vond het lastig om de technieken te combineren, in dit geval **scroll snapping** en **scroll driven animations**. Na het zien van de bestaande Lifely website en de we love web van Fenna wil ik graag nogsteeds leren hoe ik deze techniek kan toepassen en combineren met andere technieken die ik al weet of nog niet. 
 
 
 

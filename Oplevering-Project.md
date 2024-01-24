@@ -34,6 +34,22 @@ Naast de doelen die ik had gesteld aan het begin van het project heb ik ook voor
 
 De laatste week van de sprint wilde ik graag nog leren hoe ik een scroll driven indicator kon maken maar dit is helaas niet gelukt, ik vond het lastig om de technieken te combineren, in dit geval **scroll snapping** en **[Scroll Driven Animations met CSS](https://scroll-driven-animations.style/)**. Na het zien van de bestaande Lifely website en de **[We Love Web Met Fenna de Wilde](https://github.com/Jason2426/we-love-web-notes/wiki/We-love-Web--Fenna-de-Wilde-%F0%9F%91%A9%E2%80%8D%F0%9F%92%BB)** wil ik graag nogsteeds leren hoe ik **Scroll Driven Animations** kan toepassen en combineren met andere technieken die ik al weet of nog eventueel nieuwe. 
 
+Dit was mijn zelf reflectie voor dit project, over het algemeen ben ik tevreden maar het kan altijd beter.
+
+* [x] Mobile First te werk gegaan voor design en schrijven HTML&CSS
+
+* [x] Meer tijd besteed aan het maken van schetsen met goede resultaten 📝 
+
+* [x] Website gemaakt aan de hand van de browser inspector o.a. voor responsivness
+
+* [x] Nieuwe technieken toegepast (hamburger menu met JS) en (carousel met CSS scroll snap)
+
+* [x] VEeel minder tijd besteed in Figma en veeel meer tijd besteed aan het schrijven van HTML&CSs
+
+enough 🧇 wafflin ty for reading 😸 
+
+quoteVoorDitJaar "DoSomethingTheRestWillF0ll0w"
+
 
 
  

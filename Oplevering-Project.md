@@ -24,7 +24,14 @@
 
 **Feedback Jesse**
 
-Hele nette figma designs, vette site. 
+* Hele nette figma designs, prima site. 
+
+* Test met echte apparaten gebruik bijvoorbeeld de ios simulator of browserstack. 
+
+* Content mist probeer dit ook toe te voegen als je tijd hebt.
+
+* Carousel nog niet genoeg feedback maar dit had je al zelf wel door.  
+
 
 Wat zou je doen als er nog een sprint was ?
 Bugs fixen of kwaliteit website verbeteren, afwegingen maken. 

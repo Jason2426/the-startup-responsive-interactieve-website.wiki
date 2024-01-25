@@ -54,17 +54,6 @@ De responsivness van de website werkt erg goed en de site functioneert ook redel
 
 Gekozen medestudenten : Metehan, Damian en Lemuel. 
 
-
-[x] 1. Maak een lijst met taken die je wilt testen
-
-[x] 2. Schrijf de taken in scenario's 
-
-[x] 3. Proef test de scenario's 
-
-[x] 4. Test met de gebruikers 
-
-[x] 5. Documenteer je testplan in je Wiki
-
 ***
 
 ### Lighthouse test 🚨🏠 

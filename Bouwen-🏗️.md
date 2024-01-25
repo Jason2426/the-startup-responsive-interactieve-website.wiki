@@ -59,9 +59,10 @@ Zie hieronder hoe ik de CSS Scroll snap property toepas.
 
 ## Hamburger Menu met JavaScript 
 
+Voor het maken van de hamburger menu heb ik simpele javascript code gebruikt, die je hieronder kunt bekijken. Voorgaande projecten heb ik nog nooit een echt werkend interactief element kunnen bouwen dus dit was de eerste keer en het is gelukt 😸 
+
 ```js 
 
-Voor het maken van de hamburger menu heb ik simpele javascript code gebruikt, die je hieronder kunt bekijken. Voorgaande projecten heb ik nog nooit een echt werkend interactief element kunnen bouwen dus dit was de eerste keer en het is gelukt 😸 
 
 const menu = document.querySelector(".menu");
 const menuItems = document.querySelectorAll(".menuItem");

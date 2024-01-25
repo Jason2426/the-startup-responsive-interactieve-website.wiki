@@ -57,6 +57,40 @@ Zie hieronder hoe ik de CSS Scroll snap property toepas.
 
 ***
 
+## Hamburger Menu met JavaScript 
+
+```js 
+
+Voor het maken van de hamburger menu heb ik simpele javascript code gebruikt, die je hieronder kunt bekijken. Voorgaande projecten heb ik nog nooit een echt werkend interactief element kunnen bouwen dus dit was de eerste keer en het is gelukt 😸 
+
+const menu = document.querySelector(".menu");
+const menuItems = document.querySelectorAll(".menuItem");
+const hamburger= document.querySelector(".hamburger");
+const closeIcon= document.querySelector(".closeIcon");
+const menuIcon = document.querySelector(".menuIcon");
+const menuLabel = document.querySelector(".menuLabel");
+
+// const hideItem = document.querySelector(".hideItem");
+
+function toggleMenu() {
+  if (menu.classList.contains("showMenu")) {
+    menu.classList.remove("showMenu");
+    closeIcon.hidden = true;
+    menuIcon.hidden = false;
+    menuLabel.hidden = false;
+    
+  } else {
+    menu.classList.add("showMenu");
+    closeIcon.hidden = false;
+    menuIcon.hidden = true;
+    menuLabel.hidden = true;
+  }
+}
+
+hamburger.addEventListener("click", toggleMenu);
+
+```
+
 ## Suggesties 💡
 
 Krijn heeft een aantal suggesties gedaan tijdens dat ik aan het bouwen was van het project onder andere de vrij nieuwe [scroll driven animations met CSS](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_scroll-driven_animations) hij vertelde dat het vet zou zijn als ik mijn scroll indicator met de nieuwe methode zou kunnen maken maar ik vond het nog lastig om het te combineren met de code die ik al had.

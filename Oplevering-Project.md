@@ -51,7 +51,7 @@ Dit was mijn zelf reflectie voor dit project, over het algemeen ben ik tevreden 
 
 * [x] VEeel minder tijd besteed in Figma en veeel meer tijd besteed aan het schrijven van HTML&CSs
 
-enough 🧇 wafflin ty for reading 😸 
+enough 🧇 wafflin 😸 
 
 quoteVoorDitJaar "DoSomethingTheRestWillF0ll0w"
 

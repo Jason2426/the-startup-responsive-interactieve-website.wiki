@@ -21,8 +21,13 @@
 
 ## Sprint Review 🏃 
 
+
 **Feedback Jesse**
 
+Hele nette figma designs, vette site. 
+
+Wat zou je doen als er nog een sprint was ?
+Bugs fixen of kwaliteit website verbeteren, afwegingen maken. 
 
 ***
 

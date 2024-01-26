@@ -55,6 +55,9 @@ Zie hieronder hoe ik de CSS Scroll snap property toepas.
 
 ``` 
 
+* [Scroll Snap Carousel with Indicator ](https://codepen.io/nolanlawson/pen/pGLvJp)
+
+* [Scroll Snap tutorial van Krijn](https://codepen.io/krijnhoetmer/pen/qBgGwLB?editors=1100)
 ***
 
 ## Hamburger Menu met JavaScript 
